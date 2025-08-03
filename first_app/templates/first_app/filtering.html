@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Practice Filtering</title>
+</head>
+<body>
+    <h1>Let's Practice Filtering in Django</h1> <br>
+
+    <h2>Original name: {{ name }}</h2>
+    <h2>Uppercase: {{ name|upper }}</h2>
+    <h2>Length of name: {{ name|length }}</h2>
+
+    <h2>Joined List: {{ fruits|join:", " }}</h2>
+    <h2>First fruit capitalized: {{ fruits.0|capfirst }}</h2>
+    <h2>Default if empty: {{ empty_value|default:"No value found" }}</h2>
+
+    <h2>Today's Date: {{ today|date:"F d, Y" }}</h2>
+    <h2>Now in Time: {{ today|time:"H:i" }}</h2>
+
+    <h2>Price after tax (add 10): {{ price|add:"10" }}</h2>
+    <h2>Cut after 5 chars: {{ long_text|truncatechars:5 }}</h2>
+
+    <br>
+    <h2><a href="/first_app/">Back</a></h2>
+</body>
+</html>
